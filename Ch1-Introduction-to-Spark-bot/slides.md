@@ -25,7 +25,7 @@ routeAlias: agenda
     <Link to="what-is-a-robot" class="agenda-item"><div class="agenda-num">02</div><div class="agenda-topic">What is a Robot?</div></Link>
     <Link to="robot-components" class="agenda-item"><div class="agenda-num">03</div><div class="agenda-topic">Major components of a robot</div></Link>
     <Link to="quick-recap" class="agenda-item"><div class="agenda-num">04</div><div class="agenda-topic">Quick recap</div></Link>
-    <Link to="alphabot" class="agenda-item"><div class="agenda-num">05</div><div class="agenda-topic">Spark bot</div></Link>
+    <Link to="spark-bot" class="agenda-item"><div class="agenda-num">05</div><div class="agenda-topic">Spark bot</div></Link>
   </div>
   <div class="agenda-group">
     <div class="kicker">Components on Spark bot</div>
@@ -33,9 +33,7 @@ routeAlias: agenda
     <Link to="actuators" class="agenda-item"><div class="agenda-num">07</div><div class="agenda-topic">Actuators</div></Link>
     <Link to="control" class="agenda-item"><div class="agenda-num">08</div><div class="agenda-topic">Control</div></Link>
     <Link to="power" class="agenda-item"><div class="agenda-num">09</div><div class="agenda-topic">Power</div></Link>
-    <Link to="communication" class="agenda-item"><div class="agenda-num">10</div><div class="agenda-topic">Communication</div></Link>
-    <Link to="indicating-devices" class="agenda-item"><div class="agenda-num">11</div><div class="agenda-topic">Indicating devices</div></Link>
-    <Link to="alphabot-recap" class="agenda-item"><div class="agenda-num">12</div><div class="agenda-topic">Quick recap</div></Link>
+    <Link to="spark-recap" class="agenda-item"><div class="agenda-num">10</div><div class="agenda-topic">Quick recap</div></Link>
   </div>
 </div>
 </Fit>
@@ -154,7 +152,7 @@ class: highlight-current quiz
 layout: nofit
 title: Spark bot
 kicker: Introduction to Robotics
-routeAlias: alphabot
+routeAlias: spark-bot
 ---
 
 <figure class="fig">
@@ -340,56 +338,9 @@ routeAlias: power
 </v-click>
 
 ---
-title: Communication
-kicker: Components on Spark bot
-routeAlias: communication
----
-
-<div class="comm">
-  <div>
-    <div class="comm-head">✔ Wired Communication <span class="dim">— between Robot and System</span></div>
-    <ol><li>USB</li></ol>
-  </div>
-  <div v-click>
-    <div class="comm-head">✔ Wireless Communication <span class="dim">— between Robot and System, and Robot and Robot</span></div>
-    <ol>
-      <li>XBee and Bluetooth
-        <div class="thumbs">
-          <img src="./images/xbee.jpg" alt="XBee module" />
-          <img src="./images/bluetooth.png" alt="Bluetooth module" />
-        </div>
-      </li>
-      <li v-click>Infrared Remote
-        <div class="thumbs"><img src="./images/ir_remote.jpg" alt="Infrared remote control" /></div>
-      </li>
-    </ol>
-  </div>
-</div>
-
----
-title: Indicating devices
-kicker: Components on Spark bot
-routeAlias: indicating-devices
----
-
-<div class="cards">
-  <div class="card">
-    <img src="./images/oled.png" alt="1.3 inch 128x64 OLED module" />
-    <div class="card-title">✔ 128x64 OLED</div>
-  </div>
-  <div class="card" v-click>
-    <img src="./images/buzzer.jpg" alt="Buzzer" />
-    <div class="card-title">✔ Buzzer</div>
-  </div>
-  <div class="card" v-click>
-    <div class="card-title">✔ LED Array</div>
-  </div>
-</div>
-
----
 title: Test your understanding
 kicker: Components on Spark bot · Quick recap
-routeAlias: alphabot-recap
+routeAlias: spark-recap
 class: body-top big-list
 ---
 

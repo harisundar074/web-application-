@@ -6,7 +6,7 @@ This repository contains the slide decks for the AI, Robotics, and Vision-Langua
 
 | Chapter | Folder |
 |--------|--------|
-| Ch 1 — Introduction to Alphabot | `Ch1-Introduction-to-Alphabot/` |
+| Ch 1 — Introduction to Spark bot | `Ch1-Introduction-to-Spark-bot/` |
 | Ch 2 — IO Interfacing and Masking | `Ch2-IO-Interfacing-and-Masking/` |
 | Ch 3 — Motion Control and Motor Interfacing | `Ch3-Motion-Control-and-Motor-Interfacing/` |
 | Ch 4 — Pulse Width Modulation | `Ch4-Pulse-Width-Modulation/` |

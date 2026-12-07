@@ -8,7 +8,7 @@ COPY . .
 ARG VITE_DEMO_IFRAME_URL=
 RUN set -eu; \
     for module in \
-        Ch1-Introduction-to-Alphabot \
+        Ch1-Introduction-to-Spark-bot \
         Ch2-IO-Interfacing-and-Masking \
         Ch3-Motion-Control-and-Motor-Interfacing \
         Ch4-Pulse-Width-Modulation \
